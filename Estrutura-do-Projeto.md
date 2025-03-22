@@ -1,46 +1,27 @@
+# Estrutura do Projeto
+
 ### Para garantir organização e escalabilidade, seguimos uma estrutura modular para o app:
 
-📂 app-clinica-vet
- ├── 📂 src
- │   ├── 📂 assets         # Ícones, imagens e fontes
- │   ├── 📂 components     # Componentes reutilizáveis
- │   ├── 📂 contexts       # Context API (caso usemos)
- │   ├── 📂 hooks          # Hooks personalizados
- │   ├── 📂 navigation     # Configuração das rotas
- │   ├── 📂 screens        # Telas principais do app
- │   ├── 📂 services       # APIs, Firebase, notificações
- │   ├── 📂 storage        # AsyncStorage, banco de dados local
- │   ├── 📂 styles         # Estilos globais ou theme
- │   ├── 📂 utils          # Funções auxiliares
- │   ├── 📂 types          # Definições de tipos (se usarmos TypeScript)
- │   ├── App.tsx          # Arquivo principal do app
- ├── .gitignore           # Arquivos a serem ignorados pelo Git
- ├── package.json         # Dependências e scripts do projeto
- ├── tsconfig.json        # Configuração do TypeScript (se aplicável)
- ├── README.md            # Documentação inicial
+* assets/ → Armazena imagens, ícones e fontes usadas no app.
 
-📌 Explicação das pastas principais
+* components/ → Componentes reutilizáveis como botões, inputs e cards.
 
-assets/ → Armazena imagens, ícones e fontes usadas no app.
+* contexts/ → Se usarmos Context API, os providers ficam aqui.
 
-components/ → Componentes reutilizáveis como botões, inputs e cards.
+* hooks/ → Hooks personalizados, como useAuth, useFetch, etc.
 
-contexts/ → Se usarmos Context API, os providers ficam aqui.
+* navigation/ → Configuração do react-navigation para gerenciar telas.
 
-hooks/ → Hooks personalizados, como useAuth, useFetch, etc.
+* screens/ → As telas do app (ex: Home.tsx, Profile.tsx, Agendamento.tsx).
 
-navigation/ → Configuração do react-navigation para gerenciar telas.
+* services/ → Comunicação com API, Firebase, notificações push, etc.
 
-screens/ → As telas do app (ex: Home.tsx, Profile.tsx, Agendamento.tsx).
+* storage/ → Persistência de dados local com AsyncStorage ou SQLite.
 
-services/ → Comunicação com API, Firebase, notificações push, etc.
+* styles/ → Estilos globais e temas (separação de estilos facilita manutenção).
 
-storage/ → Persistência de dados local com AsyncStorage ou SQLite.
+* utils/ → Funções auxiliares como formatação de datas e validação de inputs.
 
-styles/ → Estilos globais e temas (separação de estilos facilita manutenção).
-
-utils/ → Funções auxiliares como formatação de datas e validação de inputs.
-
-types/ → Definição de tipos se usarmos TypeScript (ex: User.ts, Pet.ts).
+* types/ → Definição de tipos se usarmos TypeScript (ex: User.ts, Pet.ts).
 
 Essa estrutura modular facilita a escalabilidade e manutenção do projeto.
