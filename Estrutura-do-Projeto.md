@@ -1,6 +1,4 @@
-# Estrutura do Projeto
-
-Para garantir organização e escalabilidade, seguimos uma estrutura modular para o app:
+### Para garantir organização e escalabilidade, seguimos uma estrutura modular para o app:
 
 📂 app-clinica-vet
  ├── 📂 src
