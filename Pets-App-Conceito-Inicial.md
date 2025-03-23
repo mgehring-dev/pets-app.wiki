@@ -19,6 +19,8 @@ Sim! Você pode compartilhar o app para testes sem publicar na loja:
 
 Usando o Expo Go (só precisa compartilhar o link).
 
+Quando quiser permitir testes para outras pessoas, podemos configurar algo como TestFlight (iOS) ou distribuição de APK para Android sem precisar publicar na loja.
+
 ✅ Backend: .NET, Offline first, 
 * Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).
 * Sincronização automática quando a internet voltar.
