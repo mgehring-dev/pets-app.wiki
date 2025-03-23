@@ -1,4 +1,4 @@
-## Esboço:
+# Esboço:
 app pra clínica 
 
 que fosse tipo uma carteirinha de vacínação 
@@ -9,7 +9,7 @@ ter agenda e alerta
 
 ser possível marcar horário de banho e tosa, marcar consulta
 
-## Itens definidos:
+# Itens definidos:
 
 ✅ Plataforma: Mobile (Android/iOS)
 
