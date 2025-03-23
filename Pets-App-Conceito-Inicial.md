@@ -1,3 +1,4 @@
+## Esboço:
 app pra clínica 
 
 que fosse tipo uma carteirinha de vacínação 
@@ -8,9 +9,15 @@ ter agenda e alerta
 
 ser possível marcar horário de banho e tosa, marcar consulta
 
+## Itens definidos:
+
 ✅ Plataforma: Mobile (Android/iOS)
 
 ✅ Tecnologias: React Native (Expo, inicialmente)
+Outras pessoas podem testar meu app com Expo?
+Sim! Você pode compartilhar o app para testes sem publicar na loja:
+
+Usando o Expo Go (só precisa compartilhar o link).
 
 ✅ Backend: .NET, Offline first, 
 * Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).
