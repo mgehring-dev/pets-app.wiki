@@ -8,5 +8,5 @@ ter agenda e alerta
 
 ser possível marcar horário de banho e tosa, marcar consulta
 
-✅ Plataforma: Mobile (Android/iOS)
-✅ Tecnologias: React Native (Expo, inicialmente)
+> ✅ Plataforma: Mobile (Android/iOS)
+> ✅ Tecnologias: React Native (Expo, inicialmente)
