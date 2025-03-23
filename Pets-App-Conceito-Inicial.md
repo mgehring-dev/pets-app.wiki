@@ -11,3 +11,7 @@ ser possível marcar horário de banho e tosa, marcar consulta
 ✅ Plataforma: Mobile (Android/iOS)
 
 ✅ Tecnologias: React Native (Expo, inicialmente)
+
+✅ Backend: .NET, Offline first, 
+* Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).
+* Sincronização automática quando a internet voltar.
