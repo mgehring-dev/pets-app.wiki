@@ -22,12 +22,15 @@ ser possível marcar horário de banho e tosa, marcar consulta
 * Quando quiser permitir testes para outras pessoas, podemos configurar algo como TestFlight (iOS) ou distribuição de APK para Android sem precisar publicar na loja.
 
 ✅ Backend: .NET, Offline first, 
-* Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).
-* Sincronização automática quando a internet voltar.
+Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).Sincronização automática quando a internet voltar.
 
 # Resumo até agora
-* ✅ Frontend: React Native (começando com Expo, testando depois o React Native CLI se necessário)
-* ✅ Backend: .NET
-* ✅ Banco de dados: SQL Server (para armazenar os dados principais no backend)
-* ✅ Armazenamento local: SQLite (para suporte offline-first no app)
-* ✅ Autenticação: OAuth 2.0 (para segurança dos dados, seguindo ISO 25010)
+✅ Frontend: React Native (começando com Expo, testando depois o React Native CLI se necessário)
+
+✅ Backend: .NET
+
+✅ Banco de dados: SQL Server (para armazenar os dados principais no backend)
+
+✅ Armazenamento local: SQLite (para suporte offline-first no app)
+
+✅ Autenticação: OAuth 2.0 (para segurança dos dados, seguindo ISO 25010)
