@@ -14,12 +14,12 @@ ser possível marcar horário de banho e tosa, marcar consulta
 ✅ Plataforma: Mobile (Android/iOS)
 
 ✅ Tecnologias: React Native (Expo, inicialmente)
-Outras pessoas podem testar meu app com Expo?
-Sim! Você pode compartilhar o app para testes sem publicar na loja:
+* Outras pessoas podem testar meu app com Expo?
+* Sim! Você pode compartilhar o app para testes sem publicar na loja:
 
-Usando o Expo Go (só precisa compartilhar o link).
+* Usando o Expo Go (só precisa compartilhar o link).
 
-Quando quiser permitir testes para outras pessoas, podemos configurar algo como TestFlight (iOS) ou distribuição de APK para Android sem precisar publicar na loja.
+* Quando quiser permitir testes para outras pessoas, podemos configurar algo como TestFlight (iOS) ou distribuição de APK para Android sem precisar publicar na loja.
 
 ✅ Backend: .NET, Offline first, 
 * Banco de dados local (SQLite, Dados estruturados (listas de vacinas, consultas), Melhor para dados offline que precisam ser sincronizados).
