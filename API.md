@@ -17,3 +17,18 @@ Vamos utilizar com login do Google. Posteriormente haverá mais opções de logi
 🔍 Proteger rotas com [Authorize]
 
 📱 Preparar integração no React Native
+
+# Etapas da implementação tradicional com JWT
+
+## Criar o modelo de login (LoginDTO)
+
+## Criar um endpoint para autenticar e gerar o token
+
+## Configurar a geração do JWT
+
+## Adicionar a autenticação no Program.cs
+
+## Proteger endpoints com [Authorize]
+
+## Testar com Swagger e depois com o app
+
